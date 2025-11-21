@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  serverExternalPackages: ['@corespeed/zypher'],
+  reactStrictMode: true,
 };
 
 export default nextConfig;

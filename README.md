@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Zypher AI Agent – Real-time Web Crawler & Summarizer
 
-## Getting Started
+**A stunning, production-ready AI agent built with Next.js 14 (App Router), TypeScript, Tailwind CSS & Vercel**  
+Powered by **Claude 3.5 Sonnet** – crawls any website and gives instant beautiful summaries.
 
-First, run the development server:
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/your-username/zypher-next-agent)  
+Live Demo: https://zypher-next-agent.vercel.app (after you deploy)
+
+## Features
+
+- Real-time streaming thoughts, actions & answers  
+- One-click web crawling (any public URL)  
+- Beautiful gradient UI with glassmorphism  
+- Mobile-responsive & super fast  
+- Server-Sent Events (no extra libraries)  
+- Zero config – just add your Anthropic key  
+- Deployed on Vercel in 60 seconds  
+- TypeScript + Tailwind CSS + Next.js 14 App Router  
+
+## Tech Stack
+
+| Layer           | Technology                            |
+|-----------------|---------------------------------------|
+| Framework       | Next.js 14 (App Router)               |
+| Language        | Javascript                           |
+| Styling         | Tailwind CSS                          |
+| Deployment      | Vercel (free, instant)                |
+| AI Model        | Claude 3.5 Sonnet (Anthropic)         |
+| Streaming       | Server-Sent Events (SSE)              |
+
+## Quick Start (Local)
 
 ```bash
+# 1. Clone & enter
+git clone https://github.com/your-username/zypher-next-agent.git
+cd zypher-next-agent
+
+# 2. Install
+npm install
+
+# 3. Create .env.local (in root)
+echo "ANTHROPIC_API_KEY=sk-ant-api03-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" > .env.local
+
+# 4. Run
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

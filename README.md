@@ -4,7 +4,7 @@
 Powered by **Claude 3.5 Sonnet** – crawls any website and gives instant beautiful summaries.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/your-username/zypher-next-agent)  
-Live Demo: https://zypher-next-agent.vercel.app (after you deploy)
+Live Demo:https://my-zypher-agent.vercel.app/ 
 
 ## Features
 
